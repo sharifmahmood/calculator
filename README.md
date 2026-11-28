@@ -54,3 +54,4 @@ This project is licensed under the MIT License. Feel free to modify and distribu
 ## Contact
 
 For any issues or questions, please contact the author at [smahmood1@uca.edu](mailto:smahmood1@uca.edu).# normalcalculator
+# calculator
