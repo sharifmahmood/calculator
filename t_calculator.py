@@ -9,7 +9,6 @@ st.set_page_config(
     layout="centered"
 )
 
-# Custom CSS matching the classic StatCrunch-style appearance
 st.markdown(
     """
     <style>
@@ -20,7 +19,7 @@ st.markdown(
     }
     .calc-title {
         font-family: Georgia, 'Times New Roman', serif;
-        font-size: 1.45rem;
+        font-size: 1.5rem;
         font-weight: bold;
         color: #333333;
         margin-bottom: 0.75rem;
@@ -35,7 +34,7 @@ st.markdown(
     }
     .math-text {
         font-family: Georgia, 'Times New Roman', serif;
-        font-size: 1.2rem;
+        font-size: 1.25rem;
         color: #111111;
         padding-top: 0.3rem;
         text-align: center;
@@ -149,7 +148,7 @@ xx = np.linspace(x_min, x_max, 1200)
 yy = t.pdf(xx, df=df)
 y_max = t.pdf(0, df=df)
 
-fig, ax = plt.subplots(figsize=(6.2, 4), dpi=120)
+fig, ax = plt.subplots(figsize=(6.4, 4.2), dpi=120)
 fig.patch.set_facecolor("white")
 ax.set_facecolor("white")
 
@@ -300,6 +299,6 @@ with b2:
 st.divider()
 st.caption(
     "For a continuous Student's t random variable, P(T = t) = 0. "
-    "Therefore, P(T < t) and P(T ≤ t) are equal.\n\n "
+    "Therefore, P(T < t) and P(T ≤ t) are equal.\n\n"
     "Copyright © Dr. Sharif Mahmood. Please report if you find any issues (smahmood1@uca.edu)."
 )
