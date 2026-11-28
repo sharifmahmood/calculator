@@ -16,6 +16,10 @@ To run this application, you need to have Python installed on your machine. Foll
    ```
    git clone <repository-url>
    cd normal-distribution-calculator
+   git init
+   git branch -M main
+   git remote add origin https://github.com/sharifmahmood/normalcalculator.git
+   git push -u origin main
    ```
 
 2. Install the required dependencies:
