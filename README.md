@@ -1,6 +1,6 @@
-# Normal Distribution Probability Calculator
+# Distribution Probability Calculator
 
-This project is a web application that allows users to calculate probabilities related to the normal distribution. It provides a user-friendly interface built with Streamlit, enabling users to input parameters such as mean and standard deviation, and perform calculations to find probabilities from X-values or Z-values.
+This project is a web application that allows users to calculate probabilities related to the probability distribution. It provides a user-friendly interface built with Streamlit, enabling users to input parameters such as mean and standard deviation, and perform calculations to find probabilities from X-values or Z-values.
 
 ## Features
 
